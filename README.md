@@ -1,50 +1,34 @@
-# Welcome to your Expo app 👋
+# Moodly – Daily Mood & Reflection Tracker
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A simple and minimalistic web app for tracking daily mood, notes, and personal reflections.  
+Designed to help users understand emotional patterns over time through clean UI and an intuitive workflow.
 
-## Get started
+## ✨ Features
+- Track your daily mood with a single click  
+- Add short reflections or notes for each day  
+- Calendar-based mood visualization 
+- Clean, distraction-free UI focused on journaling  
 
-1. Install dependencies
+## 🧰 Tech Stack
+- Expo
+- React Native
+- TypeScript
+- HTML / CSS / SCSS  
+- LocalStorage for data persistence  
 
-   ```bash
-   npm install
-   ```
+## 🧩 Implementation Details
+- Built a component-based UI with React  
+- Implemented calendar view and mood-color mapping  
+- Designed an input form for daily reflections  
+- Used local storage hooks to persist user data  
+- Managed global app state for seamless navigation  
 
-2. Start the app
+## 🎯 Purpose of the App
+Moodly was created to provide a simple, private, offline-friendly way to track daily emotional well-being without logins, accounts, or cloud storage.
 
-   ```bash
-    npx expo start
-   ```
+It’s ideal for:
+- mood journaling  
+- daily reflections  
+- tracking mental patterns  
+- analyzing productivity vs. mood  
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
